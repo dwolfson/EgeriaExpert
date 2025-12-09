@@ -1,0 +1,30 @@
+[project]
+name = "egeria-expert"
+version = "0.1.0"
+description = "Building an Expert Egeria Agent"
+readme = "README.md"
+requires-python = "==3.12.*"
+dependencies = [
+    "langchain>=1.1.2",
+    "langchain-classic>=1.0.0",
+    "langchain-community>=0.4.1",
+    "langchain-core>=1.1.1",
+    "langchain-huggingface>=1.1.0",
+    "langchain-milvus>=0.3.1",
+    "langchain-openai>=1.1.0",
+    "milvus-lite>=2.5.1",
+    "mkdocs>=1.6.1",
+    "mkdocs-material>=9.6.22",
+    "mkdocs-pdf-export-plugin>=0.5.10",
+    "mkdocs-with-pdf>=0.9.3",
+    "notebook>=7.5.0",
+    "pymilvus>=2.6.5",
+    "sentence-transformers>=5.1.2",
+    "torch>=2.9.1",
+    "transformers>=4.57.0",
+    "pyarrow",
+    "cairosvg>=2.8.2",
+    "docling>=2.64.0",
+    "docling-core>=2.54.1",
+    "pandas-stubs~=2.3.3",
+]
